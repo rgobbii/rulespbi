@@ -623,7 +623,7 @@
   },
   {
     "ID": "NUMERIC_COLUMN_SUMMARIZE_BY",
-    "Name": "[Formatting] Do not summarize numeric columns",
+    "Name": "voce nao sumarizou coluna numerica",
     "Category": "Formatting",
     "Description": "Numeric columns (integer, decimal, double) should have their SummarizeBy property set to \"None\" to avoid accidental summation in Power BI (create measures instead).",
     "Severity": 3,
